@@ -69,7 +69,7 @@ Built as a multimodal retrieval-augmented generation (RAG) system, the applicati
 
 I designed the user experience and developed the application, focusing on a playful and engaging interaction while ensuring the historical sources remain transparent and accessible.`,
   client: 'Michela Vignoli / [AIT Austrian Institute of Technology](https://www.ait.ac.at/themen/data-science-artificial-intelligence)',
-  link: 'https://machina.rainersimon.io',
+  link: 'https://machina.ait.ac.at',
   screenshots: [{
     image: '/assets/img/portfolio/machina-01.jpg', alt: 'Machina Emblematica mobile start page'
   },{
