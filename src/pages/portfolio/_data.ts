@@ -42,6 +42,27 @@ export const isVideo = (screenshot: ProjectScreenshot): screenshot is ProjectVid
   'video' in screenshot;
 
 export const PROJECTS: Project[] = [{
+  title: 'Material-Wahl',
+  summary: 'An interactive visualization of the materials depicted in medieval and early modern art.',
+  image: '/assets/img/portfolio-material-wahl.jpg',
+  image_alt: 'Clusters of small medieval paintings on a dark background, arranged by the materials they depict',
+  blurb: `Material-Wahl is an interactive web application for exploring the materials depicted in medieval and early modern images – from wood and iron to brocade, velvet, and gold.
+
+Users select any combination of materials, and the artworks rearrange themselves on screen: images that depict similar materials move close together, revealing which materials often appear side by side. The layout is computed with the UMAP dimensionality reduction algorithm, and also takes into account how often each material occurs in an image.
+
+The material annotations come from [REALonline](https://realonline.imareal.sbg.ac.at/), the research database of the Institute for Material Culture of the Middle Ages and Early Modern Period (IMAREAL). The dataset currently focuses on works held today at the Belvedere in Vienna.
+
+I was responsible for the technical implementation and visualization, working with Isabella Nicka (concept and content) and Sabrina Jocher (data editing) at the University of Salzburg. The project was funded by CLARIAH-AT, with support from the Austrian Federal Ministry of Education, Science and Research (BMBWF).`,
+  client: '[IMAREAL](https://www.imareal.sbg.ac.at/) / University of Salzburg',
+  link: 'https://material-wahl.imareal.at',
+  screenshots: [{
+    image: '/assets/img/portfolio/material-wahl-01.jpg', alt: 'Artworks clustered by the materials they depict'
+  }, {
+    image: '/assets/img/portfolio/material-wahl-02.jpg', alt: 'Artworks regrouped by a selection of four materials: wood, gold, brocade and velvet'
+  }, {
+    image: '/assets/img/portfolio/material-wahl-03.jpg', alt: 'Detail view of a single artwork with its annotated materials'
+  }]
+}, {
   title: 'Recogito Studio',
   summary: 'Real-time collaborative annotation for teaching, discussion, and shared close reading.',
   image: '/assets/img/portfolio-recogito-studio.png',
